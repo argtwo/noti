@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "noti"
+version = "2.0.0"
+description = "Recopila noticias financieras y las analiza con un LLM local vía Ollama"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["ollama", "llm", "finanzas", "rss", "trading", "local-ai"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business :: Financial",
+]
+dependencies = [
+    "requests>=2.31",
+    "feedparser>=6.0",
+]
+
+[project.optional-dependencies]
+voz = [
+    "piper-tts>=1.2",
+    "sounddevice>=0.4",
+    "numpy>=1.24",
+]
+windows = [
+    "pywin32>=306; sys_platform == 'win32'",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[project.scripts]
+noti = "noti.cli:main"
+
+[project.urls]
+Repository = "https://github.com/argtwo/noti"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

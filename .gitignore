@@ -1,0 +1,40 @@
+# Datos generados localmente (análisis y conversaciones)
+data/analisis/*
+data/chats/*
+!data/analisis/.gitkeep
+!data/chats/.gitkeep
+
+# Modelos de voz Piper (~60 MB): se descargan con scripts/descargar_voz.py
+voces/*
+!voces/.gitkeep
+
+# Configuración y credenciales locales
+.env
+config.json
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporales
+*.log
+_run.*
+_pull.*
