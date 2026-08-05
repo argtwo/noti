@@ -324,3 +324,15 @@ MIT — ver [LICENSE](LICENSE).
 Las noticias pertenecen a sus respectivos medios; Noti solo consume sus feeds
 RSS públicos y trabaja con los titulares. Los precios provienen de las APIs
 públicas de Yahoo Finance y CoinGecko, sujetas a sus propias condiciones de uso.
+
+---
+
+## Autor
+
+**Fabrizio Bertolo** â€” [LinkedIn](https://www.linkedin.com/in/fabriziobertolo/) Â· [GitHub](https://github.com/argtwo)
+
+Tecnico de soporte IT con 20 anos de experiencia (Help Desk N1/N2, PostgreSQL, ERP).
+Construyo herramientas propias para automatizar trabajo real: pipelines de datos,
+integracion de LLMs y aplicaciones local-first.
+
+Si reutilizas este proyecto o tienes dudas sobre como esta montado, escribeme.
