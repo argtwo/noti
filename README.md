@@ -11,7 +11,7 @@ precios. No hay claves de API, ni cuentas, ni coste por token.
 **Activos cubiertos por defecto:** BTC, ETH, SOL, XAUUSD (oro), USOIL (WTI),
 con S&P 500, DXY, VIX y EUR/USD como contexto.
 
-> ⚠️ Proyecto personal de análisis automatizado. **No es asesoramiento
+> **Aviso.** Proyecto personal de análisis automatizado. **No es asesoramiento
 > financiero.** Un LLM puede equivocarse, alucinar datos y malinterpretar
 > titulares. No operes con dinero real basándote en su salida.
 
@@ -329,10 +329,12 @@ públicas de Yahoo Finance y CoinGecko, sujetas a sus propias condiciones de uso
 
 ## Autor
 
-**Fabrizio Bertolo** â€” [LinkedIn](https://www.linkedin.com/in/fabriziobertolo/) Â· [GitHub](https://github.com/argtwo)
+**Fabrizio Bertolo**
 
-Tecnico de soporte IT con 20 anos de experiencia (Help Desk N1/N2, PostgreSQL, ERP).
-Construyo herramientas propias para automatizar trabajo real: pipelines de datos,
-integracion de LLMs y aplicaciones local-first.
+[LinkedIn](https://www.linkedin.com/in/fabriziobertolo/) Â· [GitHub](https://github.com/argtwo)
+
+Tecnico de soporte IT. Construyo herramientas propias para automatizar trabajo real:
+pipelines de datos, integracion de LLMs y aplicaciones que funcionan sin depender de
+servicios de terceros.
 
 Si reutilizas este proyecto o tienes dudas sobre como esta montado, escribeme.
